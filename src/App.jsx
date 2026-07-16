@@ -26,8 +26,8 @@ function App() {
 
     const trimmed = taskInput.trim();
 
-    if (trimmed.length > 20) {
-      setError("Task can only be of 20 length");
+    if (trimmed.length > 50) {
+      setError("Task can only be of 50 length");
       return;
     }
 
@@ -109,7 +109,7 @@ function App() {
       style={{
         maxWidth: "500px",
         margin: "40px auto",
-        padding: "20px",
+        padding: "50px",
         borderRadius: "10px",
         boxShadow: "0px 4px 12px rgba(0,0,0,0.1)",
         background: "#fff",
